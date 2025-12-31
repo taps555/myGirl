@@ -38,8 +38,8 @@ export function HeroSection() {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5, duration: 0.8 }}
               >
-                Maaf ya sayang aku cuman bisa ngasih ginian aja, tapi ini ku
-                buat sepenuh hati kok, aku harap kamu suka❤️
+                Maaf sayang cuman bisa ngasih ginian aja, tapi ini ku buat
+                sepenuh hati kok, semoga suka❤️
               </motion.p>
             </div>
           </motion.div>
